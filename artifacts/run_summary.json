@@ -1,0 +1,24 @@
+{
+  "python_version": "3.11",
+  "project_root": "C:\\Users\\Darren\\Downloads\\Projects\\Car Sales",
+  "primary_validation": "GroupKFold over productID",
+  "selected_model": "final_ridge_engineered",
+  "selected_model_reason": "lowest grouped CV MSE",
+  "selected_model_mse": 742.7661,
+  "selected_model_rmse": 27.2537,
+  "selected_inventory_multiplier": 1.01,
+  "selected_train_profit": 366504.0,
+  "highest_profit_model": "baseline_ridge_raw",
+  "highest_profit_value": 367864.0,
+  "worst_validation_fold": {
+    "model": "final_ridge_engineered",
+    "fold": 2,
+    "mse": 1832.0188,
+    "products": 16
+  },
+  "limitations": [
+    "The dataset does not expose a true timestamp, so this repo uses grouped validation by product instead of a time-based backtest.",
+    "The hidden test set is unlabeled, so every metric is still an internal estimate.",
+    "Inventory tuning is optimized against a simple unit-economics rule rather than a full replenishment system."
+  ]
+}

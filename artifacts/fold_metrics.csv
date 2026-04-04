@@ -1,0 +1,11 @@
+model,fold,rows,products,mse,rmse,mae
+baseline_ridge_raw,1,426,16,770.259,27.7535,12.5797
+baseline_ridge_raw,2,427,16,1746.0101,41.7853,16.7197
+baseline_ridge_raw,3,427,16,219.103,14.8021,8.2186
+baseline_ridge_raw,4,424,15,437.248,20.9105,10.5786
+baseline_ridge_raw,5,424,15,573.7436,23.9529,13.5218
+final_ridge_engineered,1,426,16,726.0815,26.9459,12.3405
+final_ridge_engineered,2,427,16,1832.0188,42.8021,16.8548
+final_ridge_engineered,3,427,16,185.2706,13.6114,8.4886
+final_ridge_engineered,4,424,15,410.4602,20.2598,10.7148
+final_ridge_engineered,5,424,15,559.9996,23.6643,13.7261
